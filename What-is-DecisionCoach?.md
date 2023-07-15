@@ -1,4 +1,4 @@
-Welcome to the DecisionCoach wiki!
+DecisionCoach is an automated online decision coach.
 
 Decision coaches help people and groups make important decisions.
 
