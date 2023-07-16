@@ -1,5 +1,5 @@
 Decision Coaches ask a lot of questions to help others reach decisions.
-The order of these questions are highly variable and based on the decision coach's instinct on which question will most quickly lead to reaching an informed decision.
+The sequence in which these questions are asked is highly variable and based on the decision coach's instinct on which question will most quickly lead to reaching an informed decision.
 
 Some questions are designed to probe deeper. 
 Other questions are designed to shift attention.
