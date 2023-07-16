@@ -1,0 +1,10 @@
+Decision Coaches ask a lot of questions to help others reach decisions.
+The order of these questions are highly variable and based on the decision coach's instinct on which question will most quickly lead to reaching an informed decision.
+
+What should the decision accomplish?
+
+When is the decision due?
+
+Who has to agree with the decision?
+
+What are the criteria for comparing options?
