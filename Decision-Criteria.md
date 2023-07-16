@@ -1,0 +1,2 @@
+Decisions should satisfy a set of requirements.
+This set of requirements is also know as criteria, and when multiple options are being considered the degree to which each option satisfies the criteria should be of primary importance when choosing one over another.
