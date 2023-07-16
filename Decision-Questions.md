@@ -12,7 +12,7 @@ When is the decision due?
 
 Who has to agree with the decision?
 
-What are the criteria that will be used to compare options?
+What are the [[criteria|Decision Criteria]] that will be used to compare options?
 
 # Questions about each Option:
 
